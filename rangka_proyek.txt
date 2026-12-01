@@ -1,0 +1,29 @@
+RANGKA PROYEK AKHIR
+Sistem Prediksi Kelulusan Mahasiswa Menggunakan Algoritma Decision Tree
+
+1. Latar belakang
+   Mahasiswa dan pihak akademik memerlukan gambaran awal tentang faktor akademik yang berkaitan
+   dengan kelulusan. Proyek ini membuat aplikasi demonstrasi yang mempelajari pola dari data
+   kehadiran, tugas, UTS, dan UAS.
+
+2. Rumusan masalah
+   - Bagaimana menerapkan Decision Tree pada data akademik?
+   - Bagaimana aplikasi menerima input dan menampilkan prediksi?
+   - Bagaimana mengevaluasi performa model?
+
+3. Tujuan
+   - Membuat aplikasi prediksi berbasis Streamlit.
+   - Melatih model Decision Tree dari dataset berlabel.
+   - Menampilkan hasil pengujian dan prediksi contoh.
+
+4. Metode
+   - Memeriksa dataset dan kolom.
+   - Memisahkan fitur dan target.
+   - Membagi data latih dan data uji.
+   - Melatih DecisionTreeClassifier.
+   - Mengukur akurasi, precision, recall, F1-score, dan confusion matrix.
+
+5. Batasan
+   Aplikasi hanya demonstrasi pembelajaran. Prediksi bukan keputusan resmi dan tidak menggantikan
+   evaluasi akademik. Dataset sintetis harus diganti dengan data historis yang valid untuk
+   kesimpulan penelitian yang lebih bermakna.
